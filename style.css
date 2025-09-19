@@ -1,0 +1,91 @@
+.list{
+    background-color: rgb(116, 45, 45);
+}
+.tab1{
+    border: 1px solid #189dc5;
+    background-color: #189dc5 ;
+}
+.text1{
+    text-align: center;
+    color: white;
+}
+.tab2{
+    border: 1px solid bisque;
+    background-color: bisque ;
+    margin-top: 20px;
+    height: 500px;
+} 
+.img1{
+    width: 100px;
+    margin-left: 20px;
+}
+.text2{
+    color: black;
+    text-align: center;
+
+}
+.tab3{
+    border: 1px solid black;
+    background-color: aliceblue;
+    width: 25%;
+    text-align: center;
+}
+.tab4{
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+    margin: auto;
+border-radius: 200px;
+
+}
+.tab4{
+        border: 1px solid black;
+    background-color: black;
+    color: white;
+    margin: auto;
+border-radius: 200px;
+}
+.text4{
+    text-align: center;
+}
+.img2{
+    width: 150px;
+    height: 150px;
+    margin-left: 100px ;
+}
+.tab5{
+            border: 1px solid black;
+    background-color: white;
+    color: white;
+    width: 25%;
+border-radius: 20px;   
+}
+.tab6{
+     border: 1px solid black;
+    background-color: black;
+    border-radius: 50px;
+margin-left: 20px;
+    width: 80%;
+    
+
+}
+.tab7{
+           border: 1px solid black;
+    background-color: white;
+    color: white;
+    width: 25%;
+border-radius: 20px;     
+}
+.img3{
+    margin-right: 50px;
+    
+}
+.tab8{
+      border: 1px solid black;
+    background-color: black;
+    border-radius: 50px;
+margin-left: 90px;
+    width: 50%;
+    
+
+}
